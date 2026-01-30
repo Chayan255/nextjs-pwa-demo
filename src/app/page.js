@@ -18,6 +18,7 @@ export default function Home() {
     <main style={styles.main}>
       <h1 style={styles.title}>My First PWA 🚀</h1>
       <p style={styles.text}>This is a simple Next.js PWA demo.</p>
+      <h3>CHAYAN DAS</h3>
       <button style={styles.button}>Hello PWA</button>
     </main>
   );
